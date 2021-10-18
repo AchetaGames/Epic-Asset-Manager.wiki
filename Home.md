@@ -13,7 +13,7 @@ EAM is a frontend to Assets purchased on Epic Games Store
 ### WIP features
 * Listing and opening unreal projects from a specified directory
 * Linking to existing engine installations and launching them
-* Installing Unreal Engine (By compiling from source or using  containerized binary engine images)
+* Installing Unreal Engine (By compiling from source or using  containerized  engine binaries)
 * Home screen that contains quick access to engine installations ,  recently opened local assets and projects 
 * Dark mode support (depends on LibAdwaita)
 
