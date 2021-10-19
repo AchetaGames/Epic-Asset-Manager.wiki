@@ -1,0 +1,14 @@
+- [ ] Offline Mode
+- [ ] Logout
+- [ ] Recursive folder scan
+- [ ] Health page(you named it initial setup window)
+- [ ] Custom tags on assets
+- [ ] Home screen
+- [ ] Install Engine
+- [ ] Compile Engine from source
+- [ ] Downloaded asset distinction
+- [ ] Custom launch properties
+- [ ] Plugin management for project
+- [ ] UnrealInsights option
+- [ ] Home Screen
+- [ ] Disable Games list
