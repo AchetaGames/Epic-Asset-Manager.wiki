@@ -11,3 +11,10 @@
 - [ ] Plugin management for project
 - [ ] Unreal Insights option
 - [ ] Disable Games list
+- [ ] Add assets to Project
+- [ ] Add plugin to Project
+- [ ] Add plugin to Engine
+- [ ] Indicate available update on asset
+- [ ] Add sorting options
+  - [ ] Downloaded first
+  - [ ] Favorites first
