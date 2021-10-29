@@ -16,7 +16,7 @@ On the engine tab press the big "+" icon to open the side panel
 
 [[images/engines_add_button.png|+]]
 
-where you will be able to chose the version and if Additional Content needs to be installed.
+the side panel lets you choose the version and if Additional Content should be installed.
 
 [[images/engine_version.png|Engine versions]]
 
