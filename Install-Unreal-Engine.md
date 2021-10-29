@@ -4,7 +4,7 @@ To install Unreal Engine using the Epic Asset Manager you first need to setup yo
 
 [[images/github_preferences.png|Github Preferences]]
 
-If you are not sure how to do so use the drop down button next to the token
+Press the button next to the token input for instructions on how to get a token.
 
 After this is done you need to restart the Epic Asset Manager([#88](https://github.com/AchetaGames/Epic-Asset-Manager/issues/88)).
 
