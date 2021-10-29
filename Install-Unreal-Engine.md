@@ -12,11 +12,11 @@ You might also want to set up "Temporary Download Directory"(Needs to fit the en
 
 ## Install 
 
-On the engine tab press the big "+" icon.
+On the engine tab press the big "+" icon to open the side panel
 
 [[images/engines_add_button.png|+]]
 
-the side panel will open where you will be able to chose the version and if Additional Content needs to be installed.
+where you will be able to chose the version and if Additional Content needs to be installed.
 
 [[images/engine_version.png|Engine versions]]
 
