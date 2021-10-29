@@ -1,0 +1,27 @@
+## Setup
+
+To install Unreal Engine using the Epic Asset Manager you first need to setup your GitHub Token in Preferences
+
+[[images/github_preferences.png|Github Preferences]]
+
+If you are not sure how to do so use the drop down button next to the token
+
+After this is done you need to restart the Epic Asset Manager([#88](https://github.com/AchetaGames/Epic-Asset-Manager/issues/88)).
+
+You might also want to set up "Temporary Download Directory"(Needs to fit the engine download) and "Unreal Engine Directories" to specify the place where the Engine will be extracted to.
+
+## Install 
+
+On the engine tab press the big "+" icon.
+
+[[images/engines_add_button.png|+]]
+
+the side panel will open where you will be able to chose the version and if Additional Content needs to be installed.
+
+[[images/engine_version.png|Engine versions]]
+
+Wait for the engine download to finish
+
+[[images/engine_download.png|Download]]
+
+The engine should show up in the Engines list
