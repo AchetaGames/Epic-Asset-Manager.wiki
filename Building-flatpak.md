@@ -1,4 +1,4 @@
 ### Build flatpak
 ```bash
-meson _build --prefix=/usr --reconfigure;
+flatpak-builder --user --install build build-aux/io.github.achetagames.epic_asset_manager.json --force-clean
 ```
