@@ -1,6 +1,6 @@
 ## Setup
 
-To install Unreal Engine using the Epic Asset Manager you first need to setup your GitHub Token in Preferences
+To install Unreal Engine using the Epic Asset Manager you first need to setup your GitHub Token in [Preferences](https://github.com/settings/tokens)
 
 [[images/github_preferences.png|Github Preferences]]
 
