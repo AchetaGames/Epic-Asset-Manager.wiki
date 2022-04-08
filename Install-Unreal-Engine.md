@@ -12,7 +12,7 @@ After this is done you need to restart the Epic Asset Manager([#88](https://gith
 You might also want to set up "Temporary Download Directory"(Needs to fit the engine download) and "Unreal Engine Directories" to specify the place where the Engine will be extracted to.
 
 ### Note:
-Because of flatpak sandboxing you may encounter an error  when choosing a directory. You need to run this command to overcome this issue
+Because of flatpak sandboxing you may encounter an error  when choosing an engine install directory. You need to run this command to overcome this issue
 `flatpak override io.github.achetagames.epic_asset_manager --filesystem=<path_here>`
 
 
