@@ -13,6 +13,7 @@ You might also want to set up "Temporary Download Directory"(Needs to fit the en
 
 ### Note:
 Because of flatpak sandboxing you may encounter an error  when choosing an engine install directory. You need to run this command to overcome this issue
+
 `flatpak override io.github.achetagames.epic_asset_manager --filesystem=<path_here>`
 
 
