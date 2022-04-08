@@ -5,11 +5,17 @@ To install Unreal Engine using the Epic Asset Manager you first need to setup yo
 
 [[images/github_preferences.png|Github Preferences]]
 
-Press the button next to the token input for instructions on how to get a token.
+
 
 After this is done you need to restart the Epic Asset Manager([#88](https://github.com/AchetaGames/Epic-Asset-Manager/issues/88)).
 
 You might also want to set up "Temporary Download Directory"(Needs to fit the engine download) and "Unreal Engine Directories" to specify the place where the Engine will be extracted to.
+
+### Note:
+Because of flatpak sandboxing you may encounter an error  when choosing a directory. You need to run this command to overcome this issue
+`flatpak override io.github.achetagames.epic_asset_manager --filesystem=<path_here>`
+
+
 
 ## Install 
 
