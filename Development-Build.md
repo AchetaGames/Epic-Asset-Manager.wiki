@@ -3,6 +3,11 @@ Required dependency
 flatpak-builder
 ```
 
+Required flatpaks
+```
+flatpak install org.gnome.Sdk
+```
+
 ## fenv
 We use [fenv](https://gitlab.gnome.org/ZanderBrown/fenv) during EAM development.
 To install it
