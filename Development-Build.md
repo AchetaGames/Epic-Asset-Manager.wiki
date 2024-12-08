@@ -5,7 +5,7 @@ flatpak-builder
 
 Required flatpaks
 ```
-flatpak install org.gnome.Sdk org.gnome.Platform runtime/org.freedesktop.Sdk.Extension.rust-stable/x86_64/22.08
+flatpak install org.gnome.Sdk org.gnome.Platform org.freedesktop.Sdk.Extension.rust-stable org.freedesktop.Sdk.Extension.llvm18
 ```
 
 ## fenv
